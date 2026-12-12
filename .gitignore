@@ -1,0 +1,11 @@
+# datasets are downloaded/converted by scripts/01_prepare_dataset.py (not versioned)
+datasets/
+results/cache/
+runs/**/weights/epoch*.pt
+runs/**/weights/last.pt
+__pycache__/
+*.pyc
+yolov8n.pt
+yolo11n.pt
+runs/**/weights/
+~$*
